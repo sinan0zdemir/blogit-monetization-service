@@ -1,0 +1,15 @@
+module.exports = {
+  createArticleAccessOrder: require("./createArticleAccessOrder"),
+  getIdListOfArticleAccessOrderByField: require("./getIdListOfArticleAccessOrderByField"),
+  getArticleAccessOrderById: require("./getArticleAccessOrderById"),
+  getArticleAccessOrderAggById: require("./getArticleAccessOrderAggById"),
+  getArticleAccessOrderListByQuery: require("./getArticleAccessOrderListByQuery"),
+  getArticleAccessOrderStatsByQuery: require("./getArticleAccessOrderStatsByQuery"),
+  getArticleAccessOrderByQuery: require("./getArticleAccessOrderByQuery"),
+  updateArticleAccessOrderById: require("./updateArticleAccessOrderById"),
+  updateArticleAccessOrderByIdList: require("./updateArticleAccessOrderByIdList"),
+  updateArticleAccessOrderByQuery: require("./updateArticleAccessOrderByQuery"),
+  deleteArticleAccessOrderById: require("./deleteArticleAccessOrderById"),
+  deleteArticleAccessOrderByQuery: require("./deleteArticleAccessOrderByQuery"),
+  updateArticleAccessOrderOrderStatusById: require("./updateArticleAccessOrderOrderStatusById"),
+};

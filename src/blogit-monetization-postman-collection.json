@@ -1,0 +1,1040 @@
+{
+  "info": {
+    "name": "blogit-monetization-service API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "getArticleAccessOrder",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//articleaccessorders/:articleAccessOrderId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "articleaccessorders",
+            ":articleAccessOrderId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createArticleAccessOrder",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"articleId\": \"ID\",\n  \"price\": \"Double\",\n  \"currency\": \"String\",\n  \"status\": \"Enum\",\n  \"statusUpdateDate\": \"Date\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//articleaccessorders",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "articleaccessorders"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updateArticleAccessOrder",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"status\": \"Enum\",\n  \"statusUpdateDate\": \"Date\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//articleaccessorders/:articleAccessOrderId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "articleaccessorders",
+            ":articleAccessOrderId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deleteArticleAccessOrder",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//articleaccessorders/:articleAccessOrderId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "articleaccessorders",
+            ":articleAccessOrderId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "listArticleAccessOrders",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//articleaccessorders",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "articleaccessorders"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "checkoutstartArticleAccessOrder",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//startcheckout/articleAccessOrder/:articleAccessOrderId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "startcheckout",
+            "articleAccessOrder",
+            ":articleAccessOrderId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "checkoutcompleteArticleAccessOrder",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//completecheckout/articleAccessOrder/:articleAccessOrderId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "completecheckout",
+            "articleAccessOrder",
+            ":articleAccessOrderId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "checkoutrefreshArticleAccessOrder",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//refreshcheckout/articleAccessOrder/:articleAccessOrderId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "refreshcheckout",
+            "articleAccessOrder",
+            ":articleAccessOrderId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getEarning",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//earnings/:earningId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "earnings",
+            ":earningId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createEarning",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"articleAccessOrderId\": \"ID\",\n  \"beneficiaryType\": \"Enum\",\n  \"beneficiaryId\": \"ID\",\n  \"amount\": \"Double\",\n  \"currency\": \"String\",\n  \"payoutId\": \"ID\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//earnings",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "earnings"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updateEarning",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"payoutId\": \"ID\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//earnings/:earningId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "earnings",
+            ":earningId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deleteEarning",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//earnings/:earningId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "earnings",
+            ":earningId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "listEarnings",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//earnings",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "earnings"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getPayout",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//payouts/:payoutId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "payouts",
+            ":payoutId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createPayout",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"beneficiaryType\": \"Enum\",\n  \"beneficiaryId\": \"ID\",\n  \"amount\": \"Double\",\n  \"currency\": \"String\",\n  \"scheduledAt\": \"Date\",\n  \"stripePayoutId\": \"String\",\n  \"status\": \"Enum\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//payouts",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "payouts"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updatePayout",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"amount\": \"Double\",\n  \"stripePayoutId\": \"String\",\n  \"status\": \"Enum\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//payouts/:payoutId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "payouts",
+            ":payoutId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deletePayout",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//payouts/:payoutId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "payouts",
+            ":payoutId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "listPayouts",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//payouts",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "payouts"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getMonetizationLedger",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//monetizationledgers/:monetizationLedgerId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "monetizationledgers",
+            ":monetizationLedgerId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createMonetizationLedger",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"eventType\": \"Enum\",\n  \"mainObjectType\": \"Enum\",\n  \"mainObjectId\": \"ID\",\n  \"userId\": \"ID\",\n  \"amount\": \"Double\",\n  \"currency\": \"String\",\n  \"description\": \"String\",\n  \"stripeEventId\": \"String\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//monetizationledgers",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "monetizationledgers"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updateMonetizationLedger",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//monetizationledgers/:monetizationLedgerId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "monetizationledgers",
+            ":monetizationLedgerId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deleteMonetizationLedger",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//monetizationledgers/:monetizationLedgerId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "monetizationledgers",
+            ":monetizationLedgerId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "listMonetizationLedger",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//monetizationledger",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "monetizationledger"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getPayment",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//payment/:articleAccessOrderPaymentId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "payment",
+            ":articleAccessOrderPaymentId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getPaymentByOrderId",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//paymentbyorderid/:articleAccessOrderPaymentId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "paymentbyorderid",
+            ":articleAccessOrderPaymentId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getPaymentByPaymentId",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//paymentbypaymentid/:articleAccessOrderPaymentId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "paymentbypaymentid",
+            ":articleAccessOrderPaymentId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createPayment",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"orderId\": \"ID\",\n  \"paymentId\": \"String\",\n  \"paymentStatus\": \"String\",\n  \"statusLiteral\": \"String\",\n  \"redirectUrl\": \"String\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//payment",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "payment"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updatePayment",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"paymentId\": \"String\",\n  \"paymentStatus\": \"String\",\n  \"statusLiteral\": \"String\",\n  \"redirectUrl\": \"String\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//payment/:articleAccessOrderPaymentId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "payment",
+            ":articleAccessOrderPaymentId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "listPayments",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//payments",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "payments"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deletePayment",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//payment/:articleAccessOrderPaymentId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "payment",
+            ":articleAccessOrderPaymentId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getCustomerByUserId",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//paymentcustomers/:userId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "paymentcustomers",
+            ":userId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "listCustomers",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//customers",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "customers"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "listethods",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//listethods",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "listethods"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

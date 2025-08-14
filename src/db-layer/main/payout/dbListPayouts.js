@@ -1,0 +1,84 @@
+const { DBGetListSequelizeCommand } = require("dbCommand");
+const { sequelize, hexaLogger } = require("common");
+const { Op } = require("sequelize");
+const {
+  ArticleAccessOrder,
+  Earning,
+  Payout,
+  MonetizationLedger,
+  ArticleAccessOrderPayment,
+  PaymentCustomer,
+  PaymentMethod,
+} = require("models");
+
+class DbListPayoutsCommand extends DBGetListSequelizeCommand {
+  constructor(input) {
+    super(input);
+    this.commandName = "dbListPayouts";
+    this.emptyResult = true;
+    this.objectName = "payouts";
+    this.serviceLabel = "blogit-monetization-service";
+    this.input.pagination = null;
+  }
+
+  loadHookFunctions() {
+    super.loadHookFunctions({});
+  }
+
+  initOwnership(input) {
+    super.initOwnership(input);
+  }
+
+  // should i add this here?
+
+  // ask about this should i rename the whereClause to dataClause???
+
+  async transposeResult() {
+    for (const payout of this.dbData.items) {
+      // tarnspose dbData item
+    }
+  }
+
+  buildIncludes(forWhereClause) {
+    if (!this.input.getJoins) forWhereClause = true;
+    const includes = [];
+    return includes;
+  }
+
+  async getCqrsJoins(item) {
+    if (Payout.getCqrsJoins) {
+      await Payout.getCqrsJoins(item);
+    }
+  }
+
+  async executeQuery() {
+    const input = this.input;
+    let options = { where: this.whereClause };
+    if (input.sortBy) options.order = input.sortBy ?? [["id", "ASC"]];
+
+    options.include = this.buildIncludes();
+    if (options.include && options.include.length == 0) options.include = null;
+
+    if (!input.getJoins) {
+      options.include = null;
+    }
+
+    let payouts = null;
+
+    const selectList = this.getSelectList();
+    if (selectList && selectList.length) {
+      options.attributes = selectList;
+    }
+
+    payouts = await Payout.findAll(options);
+
+    return payouts;
+  }
+}
+
+const dbListPayouts = (input) => {
+  const dbGetListCommand = new DbListPayoutsCommand(input);
+  return dbGetListCommand.execute();
+};
+
+module.exports = dbListPayouts;

@@ -1,0 +1,15 @@
+module.exports = {
+  createArticleAccessOrderPayment: require("./createArticleAccessOrderPayment"),
+  getIdListOfArticleAccessOrderPaymentByField: require("./getIdListOfArticleAccessOrderPaymentByField"),
+  getArticleAccessOrderPaymentById: require("./getArticleAccessOrderPaymentById"),
+  getArticleAccessOrderPaymentAggById: require("./getArticleAccessOrderPaymentAggById"),
+  getArticleAccessOrderPaymentListByQuery: require("./getArticleAccessOrderPaymentListByQuery"),
+  getArticleAccessOrderPaymentStatsByQuery: require("./getArticleAccessOrderPaymentStatsByQuery"),
+  getArticleAccessOrderPaymentByQuery: require("./getArticleAccessOrderPaymentByQuery"),
+  updateArticleAccessOrderPaymentById: require("./updateArticleAccessOrderPaymentById"),
+  updateArticleAccessOrderPaymentByIdList: require("./updateArticleAccessOrderPaymentByIdList"),
+  updateArticleAccessOrderPaymentByQuery: require("./updateArticleAccessOrderPaymentByQuery"),
+  deleteArticleAccessOrderPaymentById: require("./deleteArticleAccessOrderPaymentById"),
+  deleteArticleAccessOrderPaymentByQuery: require("./deleteArticleAccessOrderPaymentByQuery"),
+  getArticleAccessOrderPaymentByOrderId: require("./getArticleAccessOrderPaymentByOrderId"),
+};

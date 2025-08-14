@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome to Service</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 40px;
+        padding: 20px;
+        background-color: #f4f4f4;
+        text-align: center;
+      }
+      .container {
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 20px;
+        background: white;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+      h1 {
+        color: #333;
+      }
+      p {
+        color: #666;
+      }
+      ul {
+        list-style-type: none;
+        padding: 0;
+      }
+      li {
+        background: #eaeaea;
+        margin: 5px 0;
+        padding: 10px;
+        border-radius: 4px;
+      }
+      .download {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 10px 15px;
+        background: #007bff;
+        color: white;
+        text-decoration: none;
+        border-radius: 4px;
+      }
+      .download:hover {
+        background: #0056b3;
+      }
+    </style>
+  </head>
+  <script>
+    async function logout() {
+      try {
+        const response = await fetch("/logout", {
+          method: "POST",
+          credentials: "include", // to send cookies if necessary
+          headers: {
+            "Content-Type": "application/json",
+          },
+        });
+        if (response.ok) {
+          window.location.href = "/login"; // redirect to login or home
+        } else {
+          alert("Logout failed");
+        }
+      } catch (err) {
+        console.error("Logout error:", err);
+      }
+    }
+  </script>
+  <body>
+    <div class="container">
+      <h1>Welcome to blogit-monetization Service</h1>
+      <p>
+        Orchestrates premium article access, payment status management, earnings
+        allocation, transactional ledger, and payout/routing to authors and
+        domains using Stripe.
+      </p>
+      <h2>Available Routes</h2>
+      <ul>
+        <li>
+          <strong>getArticleAccessOrder</strong> => GET
+          /articleaccessorders/:articleAccessOrderId
+        </li>
+
+        <li>
+          <strong>createArticleAccessOrder</strong> => POST /articleaccessorders
+        </li>
+
+        <li>
+          <strong>updateArticleAccessOrder</strong> => PATCH
+          /articleaccessorders/:articleAccessOrderId
+        </li>
+
+        <li>
+          <strong>deleteArticleAccessOrder</strong> => DELETE
+          /articleaccessorders/:articleAccessOrderId
+        </li>
+
+        <li>
+          <strong>listArticleAccessOrders</strong> => GET /articleaccessorders
+        </li>
+
+        <li>
+          <strong>checkoutstartArticleAccessOrder</strong> => PATCH
+          /startcheckout/articleAccessOrder/:articleAccessOrderId
+        </li>
+
+        <li>
+          <strong>checkoutcompleteArticleAccessOrder</strong> => PATCH
+          /completecheckout/articleAccessOrder/:articleAccessOrderId
+        </li>
+
+        <li>
+          <strong>checkoutrefreshArticleAccessOrder</strong> => PATCH
+          /refreshcheckout/articleAccessOrder/:articleAccessOrderId
+        </li>
+
+        <li><strong>getEarning</strong> => GET /earnings/:earningId</li>
+
+        <li><strong>createEarning</strong> => POST /earnings</li>
+
+        <li><strong>updateEarning</strong> => PATCH /earnings/:earningId</li>
+
+        <li><strong>deleteEarning</strong> => DELETE /earnings/:earningId</li>
+
+        <li><strong>listEarnings</strong> => GET /earnings</li>
+
+        <li><strong>getPayout</strong> => GET /payouts/:payoutId</li>
+
+        <li><strong>createPayout</strong> => POST /payouts</li>
+
+        <li><strong>updatePayout</strong> => PATCH /payouts/:payoutId</li>
+
+        <li><strong>deletePayout</strong> => DELETE /payouts/:payoutId</li>
+
+        <li><strong>listPayouts</strong> => GET /payouts</li>
+
+        <li>
+          <strong>getMonetizationLedger</strong> => GET
+          /monetizationledgers/:monetizationLedgerId
+        </li>
+
+        <li>
+          <strong>createMonetizationLedger</strong> => POST /monetizationledgers
+        </li>
+
+        <li>
+          <strong>updateMonetizationLedger</strong> => PATCH
+          /monetizationledgers/:monetizationLedgerId
+        </li>
+
+        <li>
+          <strong>deleteMonetizationLedger</strong> => DELETE
+          /monetizationledgers/:monetizationLedgerId
+        </li>
+
+        <li>
+          <strong>listMonetizationLedger</strong> => GET /monetizationledger
+        </li>
+
+        <li>
+          <strong>getPayment</strong> => GET
+          /payment/:articleAccessOrderPaymentId
+        </li>
+
+        <li>
+          <strong>getPaymentByOrderId</strong> => GET
+          /paymentbyorderid/:articleAccessOrderPaymentId
+        </li>
+
+        <li>
+          <strong>getPaymentByPaymentId</strong> => GET
+          /paymentbypaymentid/:articleAccessOrderPaymentId
+        </li>
+
+        <li><strong>createPayment</strong> => POST /payment</li>
+
+        <li>
+          <strong>updatePayment</strong> => PATCH
+          /payment/:articleAccessOrderPaymentId
+        </li>
+
+        <li><strong>listPayments</strong> => GET /payments</li>
+
+        <li>
+          <strong>deletePayment</strong> => DELETE
+          /payment/:articleAccessOrderPaymentId
+        </li>
+
+        <li>
+          <strong>getCustomerByUserId</strong> => GET /paymentcustomers/:userId
+        </li>
+
+        <li><strong>listCustomers</strong> => GET /customers</li>
+
+        <li><strong>listethods</strong> => GET /listethods</li>
+      </ul>
+      <a class="download" href="/swagger">Go to Swagger Page</a>
+      <br />
+      <a class="download" href="/getPostmanCollection" download
+        >Download Postman Collection</a
+      >
+      $loginInfo
+    </div>
+  </body>
+</html>
